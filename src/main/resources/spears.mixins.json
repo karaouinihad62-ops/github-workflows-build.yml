@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "com.notunanancyowen.spears.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["CriteriaAccessor", "EnchantmentHelperMixin", "EnchantmentMixin", "LivingEntityMixin", "MeleeAttackGoalMixin",
+             "MobEntityMixin", "PiglinEntityMixin", "ServerPlayerEntityMixin", "ZombifiedPiglinEntityMixin"],
+  "client": ["client.BipedEntityModelMixin", "client.ClientPlayerEntityMixin", "client.HeldItemFeatureRendererMixin",
+             "client.HeldItemRendererMixin", "client.ItemRendererMixin", "client.MinecraftClientMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
